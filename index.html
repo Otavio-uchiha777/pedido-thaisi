@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Posso te fazer um pedido?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="entrada" class="entrada">
+    <h1>Posso te dizer algo, Thaisi?</h1>
+    <button onclick="mostrarMensagem()">Quero ouvir</button>
+  </div>
+
+  <div id="mensagem" class="container escondido">
+    <h2>Deixa eu te contar algo, Thaisi...</h2>
+    <p>
+      Sabe, <strong>Thaisi</strong>, eu não quero apressar nada, nem dizer o que você deve sentir.  
+      Mas eu gostaria, de coração, de ter a chance de te mostrar o quanto posso te fazer bem.  
+      <br><br>
+      Eu não quero prometer perfeição — quero prometer presença.  
+      Um sorriso nos dias difíceis, um abraço quando o mundo pesar.  
+      <br><br>
+      Talvez o que eu esteja tentando dizer, de um jeito meio tímido,  
+      é que eu gostaria de uma chance... de te fazer feliz, <strong>Thaisi</strong>. 💖
+    </p>
+
+    <button onclick="voltar()">Voltar</button>
+    <audio id="musica-fundo" src="oo.zip" loop></audio>
+  </div>
+
+  <!-- Corações flutuantes -->
+  <div class="hearts" id="hearts"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
